@@ -12,6 +12,8 @@ The code is not here. This repo is only for feedback.
 2. **The time**, like 1:13, and the ability.
 3. **What you expected**, and why.
 
+In the timeline, click a press and choose **Not right? Tell us**. That fills in all of this except what you expected.
+
 One clear example is enough. You do not have to know what caused it.
 
 ## Got an idea?

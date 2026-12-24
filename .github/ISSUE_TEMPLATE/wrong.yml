@@ -34,6 +34,12 @@ body:
         - The practice fight
         - A page that does not load or looks broken
         - Something else
+  - type: textarea
+    id: details
+    attributes:
+      label: Details from the page
+      description: Filled in when you come from the page, or paste what "Copy details" gave you. It lets us see what the page saw.
+      render: text
   - type: input
     id: version
     attributes:
