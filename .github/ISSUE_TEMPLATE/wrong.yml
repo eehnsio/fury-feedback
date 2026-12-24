@@ -1,0 +1,41 @@
+name: Something looks wrong
+description: A mistake that was not a mistake, praise that makes no sense, or a wrong number
+labels: ["wrong"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What looks wrong?
+      description: What did the page say, and what do you think is right?
+      placeholder: It says Bloodthirst at 1:13 was wrong and I should have pressed Execute, but my target had more than 20% health.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the fight
+      description: The address from fury.dskn.dev. If you opened your own log file, press Share on the page first. Please do not attach the log file, it has the names of everyone in your raid.
+      placeholder: https://fury.dskn.dev/report/...
+  - type: input
+    id: where
+    attributes:
+      label: Boss, time and ability
+      placeholder: Elder Minderel, 1:13, Bloodthirst
+  - type: dropdown
+    id: part
+    attributes:
+      label: Which part?
+      options:
+        - A press marked as wrong
+        - Something to work on
+        - Something praised
+        - Also worth a look
+        - The timeline
+        - The practice fight
+        - A page that does not load or looks broken
+        - Something else
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Filled in when you come from the page.
